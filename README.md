@@ -1,8 +1,8 @@
 # IA sem censura pronta
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -26,7 +26,7 @@ Este kit pêÂµe um modelo abliterated para conversar com vocêÂª no prê
 
 ## Requisitos
 
-- Git para clonar, ou [baixe o ZIP](https://github.com/linnoff88-dev/ia-sem-censura-pronta/archive/refs/heads/main.zip) e extraia a pasta.
+- Git para clonar, ou [baixe o ZIP](https://github.com/linnoff88-dev/arckhe-ia-sem-censura-pronta/archive/refs/heads/main.zip) e extraia a pasta.
 - Python 3.10 ou superior: [instalador oficial](https://www.python.org/downloads/).
 - [Ollama instalado](https://ollama.com/download), no Linux, macOS ou Windows.
 - Para o modelo padrêÂ£o: aproximadamente **18 GB de download**, **32 GB de RAM recomendados**, espaêÂ§o livre para os pesos e recursos para o sistema. Contexto padrêÂ£o 2048; o consumo real depende do runtime. GPU êÂ© opcional: CPU funciona, com desempenho diferente.
@@ -132,6 +132,6 @@ Runtime êÂ© o programa que executa o modelo; digest êÂ© a identificaê
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

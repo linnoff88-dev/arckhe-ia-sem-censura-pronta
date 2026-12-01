@@ -20,7 +20,7 @@ This kit runs an abliterated model for you to chat with on your own computer: a 
 
 ## Requirements
 
-- Git to clone, or [download the ZIP](https://github.com/linnoff88-dev/ia-sem-censura-pronta/archive/refs/heads/main.zip) and extract the folder.
+- Git to clone, or [download the ZIP](https://github.com/linnoff88-dev/arckhe-ia-sem-censura-pronta/archive/refs/heads/main.zip) and extract the folder.
 - Python 3.10 or newer: [official installer](https://www.python.org/downloads/).
 - [Ollama installed](https://ollama.com/download), on Linux, macOS, or Windows.
 - For the default model: approximately **18 GB to download**, **32 GB RAM recommended**, free space for the weights, and resources for the system. Default context: 2048; actual memory use depends on the runtime. A GPU is optional: CPU works, with different performance.

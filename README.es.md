@@ -20,7 +20,7 @@ Este kit pone a tu disposición un modelo abliterated para conversar en tu propi
 
 ## Requisitos
 
-- Git para clonar, o [descarga el ZIP](https://github.com/linnoff88-dev/ia-sem-censura-pronta/archive/refs/heads/main.zip) y extrae la carpeta.
+- Git para clonar, o [descarga el ZIP](https://github.com/linnoff88-dev/arckhe-ia-sem-censura-pronta/archive/refs/heads/main.zip) y extrae la carpeta.
 - Python 3.10 o superior: [instalador oficial](https://www.python.org/downloads/).
 - [Ollama instalado](https://ollama.com/download), en Linux, macOS o Windows.
 - Para el modelo predeterminado: aproximadamente **18 GB de descarga**, **se recomiendan 32 GB de RAM**, espacio libre para los pesos y recursos para el sistema. El contexto predeterminado es 2048; el consumo real depende del runtime. La GPU es opcional: funciona con CPU, con un rendimiento diferente.
