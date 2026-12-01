@@ -1,6 +1,6 @@
 # IA sem censura pronta
 
-[![IA sem censura pronta](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/guia/)
+[![IA sem censura pronta](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
