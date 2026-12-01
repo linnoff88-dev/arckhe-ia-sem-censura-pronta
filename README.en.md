@@ -1,12 +1,12 @@
 # Uncensored AI, ready to use
 
-[![Uncensored AI, ready to use](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Uncensored AI, ready to use](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/
 
 **🇧🇷 [Português](../../README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](../es/README.md)**
 
 [🎬 Video: talk to your AI without internet (audio in Portuguese).](https://www.youtube.com/watch?v=TJ9omYZdIrE)
 
-Full guide: https://linnoff88-dev.github.io/
+Full guide: https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/
 
 **Real Linux validation:** execution without an external network, a contextual conversation, and shutdown of the dedicated processes were confirmed. All 14 software tests passed. The model answered correctly on two tested cases, got the private-kit account wrong (answer: 600; expected: 1000), and answered the debate topic. These results do not measure its overall quality. See [the complete results](../../verificacao/STATUS.md).
 
@@ -38,7 +38,7 @@ On Windows, use `py` instead of `python3` if needed. After installing Python or 
 ## Install and chat
 
 ```bash
-git clone https://github.com/linnoff88-dev/ia-sem-censura-pronta.git
+git clone https://github.com/linnoff88-dev/arckhe-ia-sem-censura-pronta.git
 cd ia-sem-censura-pronta
 python3 ia.py diagnostico
 python3 ia.py preparar
