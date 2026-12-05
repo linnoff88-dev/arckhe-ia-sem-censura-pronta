@@ -1,14 +1,14 @@
 # IA sin censura lista
 
-[![IA sin censura lista](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/
+[![IA sin censura lista](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/guia/)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/
 
-**🇧🇷 [Português](../../README.md) · 🇺🇸 [English](../en/README.md) · 🇪🇸 [Español](README.md)**
+**🇧🇷 [Português](../../README.md) · 🇺🇸 [English](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/) · 🇪🇸 [Español](README.md)**
 
 [🎬 Video: conversa con tu IA sin internet (audio en portugués).](https://www.youtube.com/watch?v=TJ9omYZdIrE)
 
 Guía completa: https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/
 
-**Validación real en Linux:** se confirmó la ejecución sin red externa, la conversación con contexto y el cierre de los procesos propios. Pasaron las 14 pruebas de software. El modelo acertó los tres casos probados y respondió sobre el tema de debate; esto no mide toda su calidad. Consulta [los resultados completos](../../verificacao/STATUS.md).
+**Validación real en Linux:** se confirmó la ejecución sin red externa, la conversación con contexto y el cierre de los procesos propios. Pasaron las 14 pruebas de software. El modelo acertó los tres casos probados y respondió sobre el tema de debate; esto no mide toda su calidad. Consulta [los resultados completos](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/verificacao/STATUS.md).
 
 ## Qué es
 
@@ -81,7 +81,7 @@ python3 ia.py verificar
 
 La verificación envía una pregunta real al modelo (`17 + 25`) y espera `42`. Guarda el resultado en `.estado/verificacao.json`, con el digest de los pesos, los tokens generados y las interfaces de red. El código de salida 0 significa que ese caso pasó; 1 indica una respuesta distinta; 2 indica un error de preparación o ejecución. Una respuesta correcta no demuestra competencia general ni ausencia de rechazos.
 
-Lee también [verificacao/STATUS.md](../../verificacao/STATUS.md): distingue las pruebas de software de la inferencia realmente ejecutada. La respuesta correcta de un segundo ejercicio está en `exemplos/documento-ficticio.txt`.
+Lee también [verificacao/STATUS.md](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/verificacao/STATUS.md): distingue las pruebas de software de la inferencia realmente ejecutada. La respuesta correcta de un segundo ejercicio está en `exemplos/documento-ficticio.txt`.
 
 ## Qué significa cada elección
 

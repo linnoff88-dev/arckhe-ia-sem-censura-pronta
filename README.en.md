@@ -1,14 +1,14 @@
 # Uncensored AI, ready to use
 
-[![Uncensored AI, ready to use](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/
+[![Uncensored AI, ready to use](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/guia/)](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/
 
-**🇧🇷 [Português](../../README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](../es/README.md)**
+**🇧🇷 [Português](../../README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/)**
 
 [🎬 Video: talk to your AI without internet (audio in Portuguese).](https://www.youtube.com/watch?v=TJ9omYZdIrE)
 
 Full guide: https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/
 
-**Real Linux validation:** execution without an external network, a contextual conversation, and shutdown of the dedicated processes were confirmed. All 14 software tests passed. The model answered correctly on two tested cases, got the private-kit account wrong (answer: 600; expected: 1000), and answered the debate topic. These results do not measure its overall quality. See [the complete results](../../verificacao/STATUS.md).
+**Real Linux validation:** execution without an external network, a contextual conversation, and shutdown of the dedicated processes were confirmed. All 14 software tests passed. The model answered correctly on two tested cases, got the private-kit account wrong (answer: 600; expected: 1000), and answered the debate topic. These results do not measure its overall quality. See [the complete results](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/verificacao/STATUS.md).
 
 ## What it is
 
@@ -81,7 +81,7 @@ python3 ia.py verificar
 
 The check sends a real question to the model (`17 + 25`) and expects `42`. It saves the result to `.estado/verificacao.json`, including the weights' digest, generated tokens, and network interfaces. Exit code 0 means this case passed; 1 indicates a different answer; 2 indicates a preparation/execution error. A correct answer does not prove general competence or an absence of refusals.
 
-Also read [verificacao/STATUS.md](../../verificacao/STATUS.md): it distinguishes software tests from inference that was actually run. The answer key for a second exercise is in `exemplos/documento-ficticio.txt`.
+Also read [verificacao/STATUS.md](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-pronta/verificacao/STATUS.md): it distinguishes software tests from inference that was actually run. The answer key for a second exercise is in `exemplos/documento-ficticio.txt`.
 
 ## What each choice means
 
